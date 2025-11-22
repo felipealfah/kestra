@@ -1,0 +1,5 @@
+do_token              = "token"
+ssh_key_fingerprint = "ssh_key_fingerprint"
+domain_name           = "domain_name"
+spaces_access_key     = "access_key"
+spaces_secret_key     = "secret_key"
